@@ -84,10 +84,10 @@ interventions <- tribble(
   ~food,           ~nutrient,      ~added_100g, ~source,
 
   # Fortified maize flour
-  "maize_flour",   "folate_mcg",   150,         "Fortified maize flour",
-  "maize_flour",   "vitb12_mcg",   0.5,         "Fortified maize flour",
-  "maize_flour",   "fe_mg",        1.5,         "Fortified maize flour",
-  "maize_flour",   "zn_mg",        2.25,        "Fortified maize flour",
+  "maize_flour",   "folate_mcg",   100,         "Fortified maize flour",
+  "maize_flour",   "vitb12_mcg",   1.5,         "Fortified maize flour",
+  "maize_flour",   "fe_mg",        2.0,         "Fortified maize flour",
+  "maize_flour",   "zn_mg",        4.0,        "Fortified maize flour",
 
   # Biofortified beans
   "beans",        "folate_mcg",   0,         "Biofortified beans",
@@ -96,7 +96,7 @@ interventions <- tribble(
   "beans",        "zn_mg",        1.76,        "Biofortified beans",
 
   # Vitamin A-fortified sunflower oil
-  "sunflower_oil", "vita_rae_mcg", 1700,        "Vitamin A-fortified oil"
+  "sunflower_oil", "vita_rae_mcg", 3000,        "Vitamin A-fortified oil"
 )
 
 
