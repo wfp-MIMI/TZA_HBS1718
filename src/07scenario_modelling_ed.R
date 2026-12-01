@@ -59,10 +59,10 @@ maize_products <- tibble(
 #   Zinc (mg/kg)
 #   Folate (mcg/kg)
 maize_standard <- list(
-  vitb12_mcg = 0.5,
-  fe_mg      = 1.5,
-  zn_mg      = 2.25,
-  folate_mcg = 150
+  vitb12_mcg = 1.5,
+  fe_mg      = 2.0,
+  zn_mg      = 4.0,
+  folate_mcg = 100
 )
 
 # Expected micronutrient degradation (losses): 
@@ -115,10 +115,10 @@ wheat_products <- tibble(
 
 # Tanzanian wheat flour fortification standard
 wheat_standard <- list(
-  vitb12_mcg = 1.5,
-  fe_mg      = 4,
-  zn_mg      = 4,
-  folate_mcg = 300
+  vitb12_mcg = 2.0,
+  fe_mg      = 3.0,
+  zn_mg      = 3.0,
+  folate_mcg = 200
 )
 
 # Expected micronutrient degradation (losses):
@@ -149,7 +149,7 @@ oil_products <- tibble(
 # Vitamin A fortification standard
 # Units: mcg RAE/kg
 oil_standard <- list(
-  vita_rae_mcg = 1700
+  vita_rae_mcg = 3000
 )
 
 # Expected micronutrient degradation (losses):
